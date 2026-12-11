@@ -1,0 +1,12 @@
+# Editors and OS
+*.swp
+*~
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+
+# Local plugin state, if a plugin ever writes next to its code
+state.json

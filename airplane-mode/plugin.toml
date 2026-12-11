@@ -1,0 +1,30 @@
+# Airplane Mode plugin
+
+id           = "flaveraid/airplane-mode"
+name         = "Airplane Mode"
+version      = "1.1.0"
+plugin_api   = 48
+author       = "flaveraid"
+license      = "MIT"
+icon         = "plane"
+description  = "One switch to turn off Wi-Fi, mobile broadband and other radios for air travel, and put them back afterwards."
+tags         = ["rfkill", "wireless", "airplane"]
+# rfkill is required. nmcli (connection names, modems without an rfkill switch) and
+# bluetoothctl (Bluetooth device names) are optional.
+dependencies = ["rfkill"]
+
+[[service]]
+id    = "service"
+entry = "service.luau"
+
+[[widget]]
+id    = "widget"
+entry = "widget.luau"
+
+[[panel]]
+id              = "panel"
+entry           = "panel.luau"
+width           = 400
+height          = 550
+placement       = "attached"
+open_near_click = true

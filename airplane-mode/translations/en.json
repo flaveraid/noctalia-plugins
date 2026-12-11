@@ -1,0 +1,46 @@
+{
+  "airplane": {
+    "title": "Airplane Mode"
+  },
+  "errors": {
+    "command_failed": "{command} failed: {error}",
+    "keeps_turning_on": "{radio} keeps turning back on, so Airplane Mode stopped turning it off. Turn it off from the Airplane Mode panel."
+  },
+  "panel": {
+    "empty_section": "This section is empty",
+    "no_radios": "No radios found.",
+    "reading": "Reading radios…",
+    "title": "Airplane Mode",
+    "toggle_title": "Enable Airplane Mode"
+  },
+  "radios": {
+    "bluetooth": "Bluetooth",
+    "fm": "FM Radio",
+    "gps": "GPS",
+    "nfc": "NFC",
+    "uwb": "Ultra-Wideband",
+    "wimax": "WiMAX",
+    "wlan": "Wi-Fi",
+    "wwan": "Mobile Broadband"
+  },
+  "row": {
+    "hard_blocked": "(hardware blocked)",
+    "move_apply": "Apply airplane mode",
+    "move_cellular": "Mobile broadband is always turned off in Airplane Mode",
+    "move_ignore": "Ignore in airplane mode"
+  },
+  "sections": {
+    "affected": {
+      "hint": "Turned off while Airplane Mode is on, then put back. Mobile broadband always stays here.",
+      "title": "Soft Block List"
+    },
+    "left": {
+      "hint": "Airplane Mode leaves these alone",
+      "title": "Ignore List"
+    }
+  },
+  "state": {
+    "off": "Off",
+    "on": "On"
+  }
+}
