@@ -4,6 +4,8 @@
 id           = "flaveraid/airplane-mode"
 name         = "Airplane Mode"
 version      = "1.1.0"
+updated_at   = 1797008689
+added_at     = 1797008689
 author       = "flaveraid"
 license      = "MIT"
 icon         = "plane"
